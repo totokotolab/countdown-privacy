@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Heaven &amp; Hell Countdown</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<nav aria-label="Language"><a href="../index.html">Home</a> <a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a> <span aria-current="page">English</span></nav>
+<main>
+<h1>Heaven &amp; Hell Countdown (Japanese name: 運命のカウントダウン) — Privacy Policy</h1>
+<p>Created: December 11, 2026</p>
+<p>Revised: December 13, 2026</p>
+<p>Effective date: December 13, 2026</p>
+<p>Applies to: the Android app, version 0.1.0 (package jp.totokotolab.countdown), the <strong>closed-test release</strong> in Japan (intended for users aged 18 or older)</p>
+<h2>1. Operator and contact</h2>
+<p>Toto &amp; Koto Lab / <a href="mailto:totokotolab@gmail.com">totokotolab@gmail.com</a></p>
+<h2>2. About the app</h2>
+<p>The app shows the time remaining until a date and time you set, such as an event date or a deadline. It offers a countdown timer, event notifications, and home-screen widgets. The basic features are free.</p>
+<h2>3. Information stored only on your device</h2>
+<p>The following is stored only on your device and is not sent to any server of ours (the app has no server of its own, no login, and no accounts).</p>
+<ul><li>Events: name, target date and time, your device's time zone at registration, theme (Heaven/Hell), art style, display format, notification settings, achievement records, ending-playback records, and a per-event mute setting
+</li><li>Settings: display language, sound settings (BGM, sound effects and clock sound on/off and volume), the keep-screen-on setting, and whether the first-run introduction has been shown
+</li><li>Timer state: running state, set duration, remaining time, start and end times, and the result of the effects
+</li><li>The link between widgets and events
+</li><li>A record that "an ad-removal purchase was confirmed" (one yes/no item): this closed-test version does not create this record. Only if an earlier version already recorded it, the app reads that record on your device and does not show ads. The order ID, purchase time, and purchase token are not stored.
+</li></ul>
+<h2>4. Permissions</h2>
+<ul><li>Notifications (Android 13 and later ask for your permission): for advance and arrival notifications for events and the timer-end notification.
+</li><li>Exact alarms: to update notifications and widgets at the exact deadline. If "Alarms &amp; reminders" is not allowed, timing may be less exact.
+</li><li>Receiving the device-restart event: to schedule notifications again after a restart. The app also uses vibration.
+</li><li>Components for ads (such as the Google Mobile Ads SDK) add permissions (for example internet access, network status, the advertising ID, and background-operation permissions). They are used to fetch ads and for the ads to work.
+</li><li>The component for Google Play purchases adds a permission (com.android.vending.BILLING) that remains in the app. However, this version does not connect to or query the purchase feature (Section 6).
+</li><li>The app has no feature that requests access to your contacts, location, microphone, camera, or photos and files. However, the ad component may estimate the approximate location of your device from its IP address (Section 5).
+</li></ul>
+<h2>5. Ads and consent (Google SDKs)</h2>
+<h3>Showing ads</h3>
+<ul><li>The app shows banner ads on the "TOP" screen and the "event list" screen. It uses the Google Mobile Ads SDK (AdMob) to fetch ads and the User Messaging Platform (UMP) to obtain consent.
+</li><li><strong>In this release, all ads are test ads provided by Google.</strong> Even with test ads, the SDKs work the same way as for live ads: communication is encrypted with HTTPS (TLS) and test ad content is returned. What the consent check (below) sends, what it stores on your device, and how it is encrypted are also the same with test ads. This does not mean that no communication or data handling takes place.
+</li><li>The app does not pass the content of your events, such as names or dates, into ad requests.
+</li></ul>
+<h3>Information sent by the ads SDK</h3>
+<ul><li>According to Google's official documentation (<a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noreferrer">https://developers.google.com/admob/android/privacy/play-data-disclosure</a>), the Google Mobile Ads SDK automatically collects and shares, for advertising, analytics, and fraud prevention: the IP address (which may be used to estimate the general location of a device), app interactions (such as app launches and taps), diagnostic information (such as crash logs and app launch time), and identifiers such as the advertising ID and app set ID. The documentation states this data is encrypted in transit using TLS. The advertising ID can be reset or deleted in your Android device settings (Google's documentation describes the SDK's collection of the advertising ID as optional). We have not confirmed any setting that lets you individually decline the collection of your IP address or of app-interaction and diagnostic information.
+</li><li>Retention and other handling follow Google's policies; the app cannot manage or delete them. We found no retention period in Google's official documentation or in the explanation from Google support.
+</li></ul>
+<h3>Consent check (UMP)</h3>
+<ul><li><strong>Information sent to Google for the consent check (UMP):</strong> when you start the app and open a screen that shows ads ("TOP" or the "event list"), UMP contacts Google's privacy and messaging servers and sends the following (as explained by Google support):
+<ul><li>About this app: the AdMob app ID, package name, app version, and display name
+</li><li>About your device and the request: the operating system type (Android) and API level (version), device model, language, User-Agent (information about the software making the request), and IP address (used to determine which regional regulations apply)
+</li><li>About consent: the UMP version, the value of the age-related consent setting, consent records already stored on your device, and the choices you make on a consent screen
+</li><li>Diagnostics: for example how long the consent request took and any errors
+</li></ul>
+</li><li><strong>Why it is sent:</strong> to determine whether a consent message or a privacy-options entry point is needed in your region, to load and show the appropriate form, and to check or update your consent status.
+</li><li><strong>Sharing with Google:</strong> the UMP information above, including the choices you make on a consent screen and consent records already stored on your device, is sent to Google, and we treat it as shared with Google. The purpose is, as described above, to check the consent needed in your region and to update your consent status.
+</li><li><strong>What is stored on your device:</strong> UMP stores the consent state (including whether a privacy-options entry point is required) and consent records in industry-standard formats in the app's storage on your device. They carry over to later launches, and the ad component can read them on the device. This storage on your device is separate from the sending and sharing with Google described above. The app does not include components that mediate ads from other ad companies.
+</li><li><strong>Encryption in transit:</strong> communication by UMP (such as updating the consent status, fetching forms, and sending your choices) is encrypted with HTTPS (TLS) (as explained by Google support). If you open an external page linked from a consent screen, the encryption of that page depends on its URL.
+</li></ul>
+<h3>Changing consent and other points</h3>
+<ul><li>If a consent screen was shown, you can change your choice from "Ad privacy settings" in Settings.
+</li><li>If an ad-removal purchase is recorded (Section 3), the app does not load ads or request consent.
+</li><li>The app does not include any analytics or crash-reporting component separate from the ad components.
+</li><li>For how ads are delivered, please also see Google's Privacy Policy (<a href="https://policies.google.com/privacy" rel="noreferrer">https://policies.google.com/privacy</a>).
+</li></ul>
+<h2>6. In-app purchase</h2>
+<ul><li>This closed-test version does not provide ad-removal purchase or restore. The Settings screen has "Remove ads" and "Restore purchase" buttons, but tapping them only shows a notice that they are unavailable in this test version.
+</li><li>This version does not connect to Google Play's purchase feature (Billing). It does not query purchase status, products, or prices, start a purchase, restore, or acknowledge a purchase, and it receives no purchase information.
+</li><li>If we offer purchases in the future, we will revise this policy and notify you.
+</li></ul>
+<h2>7. Contact, email and copy</h2>
+<ul><li>From "About this app" in Settings, you can open your email app or copy just the email address.
+</li><li>When the email app opens, the only thing the app fills in is the recipient (<a href="mailto:totokotolab@gmail.com">totokotolab@gmail.com</a>). No subject, body, event details, or device information is attached, and the app never sends anything automatically.
+</li><li>You write and send the message yourself in your email app. Information you send us (such as your email address) is used to reply and respond.
+</li><li>"Copy address" copies only the email address text to your device's clipboard, when you tap it. The app does not send it anywhere.
+</li></ul>
+<h2>8. Information we receive</h2>
+<p>The app does not automatically send your events or settings to any server of ours (we have none). Information you choose to send us when you contact us (such as your email address) is used to reply and respond. Information that the ad components send to Google (Section 5) is handled under Google's policies. Whether any aggregated or diagnostic information is made available to the developer through advertising or Google Play, and what it contains, has not been confirmed at this time. We will update this when confirmed.</p>
+<h2>9. Retention, deletion and backup</h2>
+<ul><li>You can delete an event with the delete action in the app. Clearing the app's data in device settings or uninstalling the app removes the data on your device (we do not guarantee complete erasure).
+</li><li>The app is set not to use Android's automatic backup. How data is handled when you change devices has not been verified (we do not guarantee data transfer).
+</li><li>This version has no feature to restore a purchase.
+</li><li>The delete action above, clearing the app's data, and uninstalling remove data on your device. They do not remove information that was sent to and shared with Google through the ad and consent features, and information kept on Google's side cannot be deleted from within the app.
+</li><li>At present, the app does not provide a dedicated way to request deletion of information sent to and shared with Google. You can still contact us as usual (Sections 1 and 7).
+</li></ul>
+<h2>10. Showing this policy in the app</h2>
+<p>"About this app" has a Privacy Policy entry. In this version (0.1.0) of the app, tapping it shows "Coming soon. It will open from here once it is published." and the app does not open this page. The app does not add the content of your events, such as names or dates, to any link. When you open this page in a browser, ordinary communication takes place between your browser and the site hosting it.</p>
+<h2>11. Third-party services</h2>
+<p>Google (Google Play, Google Mobile Ads SDK/AdMob, User Messaging Platform), each under its own terms and privacy policy.</p>
+<h2>12. Intended age</h2>
+<p>This release is intended for users aged 18 or older. The app has no age-entry or underage access-blocking mechanism.</p>
+<h2>13. Changes</h2>
+<p>We will update this page when the content changes. We will announce important changes together with the update date.</p>
+</main>
+</body>
+</html>

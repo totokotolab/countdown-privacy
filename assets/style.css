@@ -1,0 +1,18 @@
+:root { color-scheme: light dark; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0 auto;
+  max-width: 44rem;
+  padding: 1rem max(1rem, env(safe-area-inset-right)) 3rem max(1rem, env(safe-area-inset-left));
+  font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", Meiryo, sans-serif;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+nav a, nav span { padding: 0.5rem 0; }
+nav span { font-weight: 700; }
+h1 { font-size: 1.5rem; line-height: 1.4; text-wrap: balance; line-break: strict; }
+h2 { font-size: 1.2rem; line-height: 1.5; margin-top: 2rem; }
+h3 { font-size: 1.05rem; margin-top: 1.5rem; }
+ul { padding-left: 1.25rem; }
+li { margin: 0.35rem 0; }
